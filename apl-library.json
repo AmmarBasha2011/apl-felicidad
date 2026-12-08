@@ -1,0 +1,20 @@
+{
+  "name": "felicidad",
+  "package": "felicidad",
+  "version": "1.0.0",
+  "title": "مكتبة felicidad للغة APL",
+  "description": "مكتبة felicidad للغة APL. كلمات عربية للغة APL تلف حزمة felicidad.",
+  "entry": "felicidad_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "felicidad"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "felicidad"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-felicidad"
+}
